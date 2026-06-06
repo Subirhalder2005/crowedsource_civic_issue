@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Problem</title>
+
+    <link rel="stylesheet" href="css/report.css">
+</head>
+<body>
+
+<div class="report-container">
+
+    <h2>Report Civic Problem</h2>
+
+    <label>Upload Image</label>
+
+    <input type="file" id="imageInput" accept="image/*">
+
+    <br><br>
+
+    <label>Description</label>
+
+    <textarea
+    placeholder="Describe your issue"></textarea>
+
+    <br>
+
+    <button type="button" onclick="startVoice()">
+        🎤 Voice Input
+    </button>
+
+    <p id="location">
+        Fetching Location...
+    </p>
+
+    <button class="submit-btn">
+        Submit Complaint
+    </button>
+    <script src="js/report.js"></script>
+</div>
+
+
+
+
+</body>
+</html>
